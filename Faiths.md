@@ -1,9 +1,11 @@
 # Official Faiths
+These faiths have been approved of by the [Directorate of Faith](Directorates#Faith).
+
 ## [Capitalism]()
 ### Gods, Figures, Symbols
 * The All-Manager
 * Universal Credits
-
+Council of Liberty
 ### Belief
 At some point, philanthropy became missionary work due to the ever increasing debt and homelessness that came with Hyper-Capitalism.In an attempt to make Capitalism look good (and become tax free) it was converted to a religious movement. Each Credit is a blessing of itself, and in order to reach the after life you must report your income to the All-Manager where you will be assigned a position based on your earnings. The higher the earnings the better your position.
 
@@ -71,6 +73,8 @@ Though both have their views, they generally get along and come to the agreement
 
 
 # Cults
+These "faiths" have been banned, outlawed,or abolished by the [Directorate of Faith](Directorates#Faith).
+
 ## [Cult of the Kindred]()
 ### Gods, Figures, Symbols
 * [[Regithath]]
