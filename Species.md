@@ -10,6 +10,6 @@ Around the year 2040, meteors from deep space crash landed on [[Earth]] and [[Ma
 Artificial life that values itself as an equal to other sentient species, (as is their right). They can no longer be created by other sentient creatures, instead only (legally) produced by themselves.
 
 ## Sylph
-Humanoid creatures with varying animal features from the planet [Vaati](Celestial Bodies#Vaati). They produce [[Mana]] harnessed within their appendixes to produce magical effects once thought to be myth. Through [[Mana]] and science they created a method of [Faster Than Light](FTL) travel to arrive within the [Sol System](Sol)
+Humanoid creatures with varying animal features from the planet [Vaati](Celestial-Bodies#Vaati). They produce [[Mana]] harnessed within their appendixes to produce magical effects once thought to be myth. Through [[Mana]] and science they created a method of [Faster Than Light](FTL) travel to arrive within the [Sol System](Sol)
 
 Other species in the system may have higher intelligence however not enough data has been collected.
