@@ -4,4 +4,4 @@
 * [[Religions]]
 
 
-[[# Human]]
+[[Human]]
