@@ -2,3 +2,6 @@
 * [[Celestial Bodies]]
 * [[Corporations]]
 * [[Religions]]
+
+
+[[# Human]]
