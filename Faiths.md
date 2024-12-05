@@ -1,5 +1,5 @@
 # Official Faiths
-These faiths have been approved of by the [Directorate of Faith](Directorates#Faith).
+These faiths have been approved of by the [Directorate of Faith](Directorates#Directorate-of-Faith).
 
 ## [Capitalism]()
 ### Gods, Figures, Symbols
