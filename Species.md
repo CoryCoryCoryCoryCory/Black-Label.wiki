@@ -1,7 +1,8 @@
 There are 4 know sentient species in the [[Sol System]]:
-* [[Human]]
-* [[Mord]]
-* [[Prefab]]
-* [[Sylph]]
+* **Human**
+
+* **Mord**
+* **Prefab**
+* **Sylph**
 
 Other species in the system may have higher intelligence however not enough data has been collected.
