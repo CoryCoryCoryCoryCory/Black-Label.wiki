@@ -5,7 +5,7 @@ Spoken by horrors, consists of whispers and hisses of unintelligible sounds. Mor
 Adiazo translates to "Empty Mouth" or "False Words".
 
 # Altapar
-A refined language created by the [Altapar]. It translates to "High Speak" and often is spoken by royalty and other high status figures of [Sylph](Species#Sylph).
+A refined language created by the [Altapar](Species#Sylph). It translates to "High Speak" and often is spoken by royalty and other high status figures of [Sylph](Species#Sylph).
 
 # Binary
 
