@@ -15,6 +15,6 @@
 # Space Stations
 
 # Stars
-* [[Sol]]
+* Sol
 # Other
 
