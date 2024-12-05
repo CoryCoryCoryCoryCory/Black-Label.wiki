@@ -1,5 +1,5 @@
 # Sentient Species
-There are 4 know sentient species in the [[Sol System]]:
+There are 4 know sentient species in the [Sol System](Sol):
 ## Human
 ## Mord
 ## Prefab
