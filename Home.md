@@ -4,4 +4,4 @@
 * [[Religions]]
 
 
-[Test](Species#Human)
+[Test](Species#Sylph)
