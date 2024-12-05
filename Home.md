@@ -1,4 +1,6 @@
-* [[Species]]
-* [[Celestial Bodies]]
-* [[Corporations]]
-* [[Faiths]]
+|Content|
+|:-|
+|[[Species]]|
+|[[Celestial Bodies]]|
+|[[Corporations]]|
+|[[Faiths]]|
