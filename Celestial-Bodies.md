@@ -12,9 +12,11 @@
 * [[Mercury]]
 * [[Saturn]]
 * [[Venus]]
+
 # Space Stations
 
 # Stars
 * Sol
+
 # Other
 
