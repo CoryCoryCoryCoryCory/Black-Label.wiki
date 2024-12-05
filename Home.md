@@ -4,4 +4,4 @@
 * [[Religions]]
 
 
-[[Human]]
+[[Species#Human]]
