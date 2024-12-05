@@ -1,4 +1,4 @@
-* [Species](https://google.com)
-* [Celestial Bodies]()
-* [Corporations]()
-* [Religions]()
+* [[Species]]
+* [[Celestial Bodies]]
+* [[Corporations]]
+* [[Religions]]
