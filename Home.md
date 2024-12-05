@@ -1,2 +1,4 @@
-Welcome to the Black-Label wiki!
-* 
+* Species<https://google.com>
+* Celestial Bodies
+* Corporations
+* Religions* 
