@@ -1,3 +1,4 @@
+# Sentient Species
 There are 4 know sentient species in the [[Sol System]]:
 ## Human
 ## Mord
