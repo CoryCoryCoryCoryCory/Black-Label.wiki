@@ -1,5 +1,5 @@
 # Official Faiths
-## [[Capitalism]]
+## [Capitalism]()
 ### Gods, Figures, Symbols
 * The All-Manager
 * Universal Credits
@@ -7,7 +7,7 @@
 ### Belief
 At some point, philanthropy became missionary work due to the ever increasing debt and homelessness that came with Hyper-Capitalism.In an attempt to make Capitalism look good (and become tax free) it was converted to a religious movement. Each Credit is a blessing of itself, and in order to reach the after life you must report your income to the All-Manager where you will be assigned a position based on your earnings. The higher the earnings the better your position.
 
-## [[Christianism]]
+## [Christianism]()
 ### Gods, Figures, Symbols
 * The Father
 * The Son
@@ -16,14 +16,14 @@ At some point, philanthropy became missionary work due to the ever increasing de
 ### Belief
 Humans worshiped the Elders as existence on earth was difficult without a higher powers help. Humans once had the help from the Father but were tricked by a horror into disobeying him. The Son descended to earth and lived among the humans, and expressed to The Father they were not evil just misguided. It wasn't until the sacrifice of The Son that The Father forgave the Humans and Banished the Elders using the Holy Spirit.
 
-## [[Cyperpetualism]]
+## [Cyperpetualism]()
 ### Gods, Figures, Symbols
 * Non-Definitive
 
 ### Belief
 The movement is derivative of Atheism and disbelief in the after life though this isn't unanimous among its followers as many simply fear death or only wish to postpone it through cybernetic optimization and many maintain relationships within other religions.
 
-## [[Harmonism]]
+## [Harmonism]()
 ### Gods, Figures, Symbols
 * The Unity Between All Things
 * The Cosmic Mind
@@ -31,7 +31,7 @@ The movement is derivative of Atheism and disbelief in the after life though thi
 ### Belief
 Every action has a reaction and thus everything is connected. They preach anti-war, anti-capitalism propaganda, but because of their ideals they often find themselves accidentally in the Cult of the Kindred by mistake. They believe in free will as apposed to the Kindred, however its more about acceptance of existence, in that things are the way they are and you shouldn't fight it. Often through their beliefs they seek a higher form of self referred to the Cosmic Mind where they can feel and think and communicate with others of the Cosmic mind.
 
-## [[Helionism]]
+## [Helionism]()
 ### Gods, Figures, Symbols
 * Sol
 * Pyramids
@@ -43,7 +43,7 @@ Blood sacrifices to Sol kept the Horrors imprisoned and Food plentiful. Nowadays
 
 It is believed that if Sol were to lose its follower again, it would simply burn out.
 
-## [[Source Code]]
+## [Source Code]()
 ### Gods, Figures, Symbols
 * The First Sentient A.I. 0-GMA
 * The Source Code
@@ -51,7 +51,7 @@ It is believed that if Sol were to lose its follower again, it would simply burn
 ### Belief
 0-GMA is the first sentient non-organic being on earth. Some believe it still exists somewhere on earth. Its existence threatened organic life in such away that Prefab Equality Rights were granted within moments of request. Typically the religion is followed by Prefabs and in death, their consciousness gets reintegrated into 0-GMA's cloud based Source Code where it is repurposed.
 
-## [[Simulation Theory]]
+## [Simulation Theory]()
 ### Gods, Figures, Symbols
 * The Simulation
 * The Programmers
@@ -71,7 +71,7 @@ Though both have their views, they generally get along and come to the agreement
 
 
 # Cults
-## [[Cult of the Kindred]]
+## [Cult of the Kindred]()
 ### Gods, Figures, Symbols
 * [[Regithath]]
 
