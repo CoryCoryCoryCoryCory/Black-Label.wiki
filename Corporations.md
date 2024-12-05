@@ -41,7 +41,7 @@ Hyper-Capitalism has won as the preferred method of Economic and Political Syste
 
 **Minor:** Magic, Property
 
-## [[G.R.I.D]]
+## [[G.R.I.D.]]
 **Major:** Energy
 
 **Minor:** Property, Vehicles
