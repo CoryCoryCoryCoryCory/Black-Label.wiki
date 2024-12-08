@@ -40,7 +40,8 @@ Hyper-Capitalism has won as the preferred method of Economic and Political Syste
 **Minor:** Energy, Vehicles
 
 ## [[Edison Motors]]
-Minor rival to [Tesla](https://en.wikipedia.org/wiki/Tesla,_Inc.) in the mid-20's, 'Teslas stock plummeted due to its artificial inflation during the second [Trump](https://en.wikipedia.org/wiki/Donald_Trump) administration. Edison ended up purchasing everything and selling off any assets that weren't the production of vehicles.
+>Minor rival to [Tesla](https://en.wikipedia.org/wiki/Tesla,_Inc.) in the mid-20's, 'Teslas stock plummeted due to its artificial inflation during the second [Trump](https://en.wikipedia.org/wiki/Donald_Trump) administration. Edison ended up purchasing everything and selling off any assets that weren't the production of vehicles.
+
 **Major:** Vehicles
 
 **Minor:** Transportation, Cybernetics
