@@ -2,7 +2,7 @@ Hyper-Capitalism has won as the preferred method of Economic and Political Syste
 
 # Top 20
 ## [[Alphabet]]
->The number one information broker in the solar system, has always been good at gathering personal data, even before they were selling it.
+>The number one information broker in the solar system, has always been good at gathering personal data, even before they were selling it. Most well known for their [[Labyrinth]] viewing service "Adamant".
 
 **Major:** Information
 
@@ -16,12 +16,15 @@ Hyper-Capitalism has won as the preferred method of Economic and Political Syste
 **Minor:** Electronics, Weapons
 
 ## [[Amazon]]
+>Originally got its humble start in the sale of books online, the company move to drop shipping and expanded form there. Now it owns the Amazon rain forest on [Earth](Celestial-Bodies#Earth) where 40% has been converted into a getaway resort.
 
 **Major:** Commodities
 
 **Minor:** Entertainment, Construction
 
 ## [[Cornell Medical Institute]]
+>
+
 **Major:** Medical Care
 
 **Minor:** Cybernetics, Property
