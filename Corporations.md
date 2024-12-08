@@ -2,16 +2,19 @@ Hyper-Capitalism has won as the preferred method of Economic and Political Syste
 
 # Top 20
 ## [[Alphabet]]
+The number one information broker in the solar system, has always been good at gathering personal data, even before they were selling it.
 **Major:** Information
 
 **Minor:** Electronics, Weapons
 
 ## [[AMD]]
+Had a huge breakthrough in the production of AI and Machines capable of harnessing it, until the Sentience Rights were enacted prohibiting the creation of Prefabs. Now they're back to their roots of riding the curtails of N-Vision with slightly cheaper and warmer tech.
 **Major:** Cybernetics
 
 **Minor:** Electronics, Weapons
 
 ## [[Amazon]]
+
 **Major:** Commodities
 
 **Minor:** Entertainment, Construction
