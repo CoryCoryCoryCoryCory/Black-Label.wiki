@@ -16,7 +16,7 @@ Hyper-Capitalism has won as the preferred method of Economic and Political Syste
 **Minor:** Electronics, Weapons
 
 ## [[Amazon]]
->Originally got its humble start in the sale of books online, the company move to drop shipping and expanded form there. Now it owns the Amazon rain forest on [Earth](Celestial-Bodies#Earth) where 40% has been converted into a getaway resort.
+>Originally got its humble start in the sale of books online, the company move to drop shipping and expanded form there. Now it owns the Amazon rainforest on [[Earth]] where 40% has been converted into a getaway resort.
 
 **Major:** Commodities
 
@@ -40,6 +40,7 @@ Hyper-Capitalism has won as the preferred method of Economic and Political Syste
 **Minor:** Energy, Vehicles
 
 ## [[Edison Motors]]
+Minor rival to Tesla in the mid-20's, [Tesla](https://en.wikipedia.org/wiki/Tesla,_Inc.)'s stock plummeted due to its artificial inflation during the second [Trump](https://en.wikipedia.org/wiki/Donald_Trump) administration. Edison ended up purchasing everything and selling off any assets that weren't the production of vehicles.
 **Major:** Vehicles
 
 **Minor:** Transportation, Cybernetics
