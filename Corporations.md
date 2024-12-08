@@ -49,7 +49,7 @@ Hyper-Capitalism has won as the preferred method of Economic and Political Syste
 
 **Minor:** Magic, Property
 
-## [[G.R.I.D.]]
+## [[GRIDWORX]]
 **Major:** Energy
 
 **Minor:** Property, Vehicles
@@ -89,7 +89,7 @@ Hyper-Capitalism has won as the preferred method of Economic and Political Syste
 
 **Minor:** Magic, Property
 
-## [[Stellar Energy]]
+## [[Héngxīng Stellar Energy]]
 **Major:** Energy
 
 **Minor:** Magic, Construction
