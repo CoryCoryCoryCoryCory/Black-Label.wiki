@@ -36,8 +36,8 @@ You gain an additional 20% credits for jobs and once per long rest if your hit p
 |[Charlatan]()||
 |:-|:-|
 |Skill Proficiencies| Deception, Pick-Pocket|
-|Tool Proficiencies| Disguise Kit, Forgery Kit|
-|Equipment| Fine Clothes, Disguies Kit, Misc. Con-tools, Common Clothes, 1500 Credits|
+|Tool Proficiencies| Cosmetology Kit, Forgery Kit|
+|Equipment| Fine Clothes, Cosmetology Kit, Misc. Con-tools, Common Clothes, 1500 Credits|
 
 Feature:
 You have 2 false identities at all times. Each identity comes with official documents, paper, letters, and access cards where appropriate.
@@ -103,7 +103,7 @@ After each quarter (12 Long rests), you can request a performance review, potent
 |[Politician]()||
 |:-|:-|
 |Skill Proficiencies| Persuasion, Gather Information|
-|Langauges| 2 of Choice|
+|Languages| 2 of Choice|
 |Equipment| Political Pamphlet, Fine Clothes, Common Clothes, 2000 Credits|
 
 Feature:
@@ -113,3 +113,33 @@ Followers can be curried during missions by interacting with individuals or thro
 Political rivals will attempt to quiet you if you become too aggressive or pronounced.
 
 ***
+|[Student]()||
+|:-|:-|
+|Skill Proficiencies| 2 of Choice from Intelligence|
+|Languages| 2 of Choice|
+|Equipment| Laptop, Backpack of School Supplies, Common Clothes, 500 Credits|
+
+Feature:
+You gain expertise in an Intelligence Skill of your choice.
+
+***
+|[Politician]()||
+|:-|:-|
+|Skill Proficiencies| Persuasion, Gather Information|
+|Languages| 2 of Choice|
+|Equipment| Political Pamphlet, Fine Clothes, Common Clothes, 2000 Credits|
+
+Feature:
+During short and long rests, you will occasionally receive donations of either items or credits from factions that agree with your political stance. You can command your followers to protest, riot and eventually raid locations.
+Followers can be curried during missions by interacting with individuals or through social media platforms through the Labyrinth.
+
+Political rivals will attempt to quiet you if you become too aggressive or pronounced.
+
+***
+
+Spacer
+
+Trucker
+
+Deep Miner
+
