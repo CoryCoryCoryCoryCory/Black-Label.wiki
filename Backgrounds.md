@@ -1,4 +1,4 @@
-|Acolyte||
+|[[Acolyte]]()||
 |:-|:-|
 |Skill Proficiencies| Insight, Religion|
 |Languages|2 of choice|
@@ -10,7 +10,7 @@ Gain a first level prayer.
 You and your adventuring companions can expect to receive free healing and care at a temple, shrine, or other established presence of your faith, though you must provide any material components needed for the prayers.
 
 ***
-|Charlatan||
+|[[Charlatan]]()||
 |:-|:-|
 |Skill Proficiencies| Deception, Pick-Pocket|
 |Tool Proficiencies| Disguise Kit, Forgery Kit|
@@ -21,7 +21,7 @@ You have 2 false identities at all times. Each identity comes with official docu
 You can replace an identity with another during a long rest. The higher the profile, the easier it is to see through the charade.
 
 ***
-|Criminal||
+|[[Criminal]]()||
 |:-|:-|
 |Skill Proficiencies| Lock-Pick, Stealth|
 |Tool Proficiencies| Thieves' Tools|
@@ -35,7 +35,7 @@ Buying items from the Night Forum are often cheaper by about 20% but carry a 30%
 You can purchase intel and services on the night forum as well, nearly instantly, once someone bites.
 
 ***
-|Entertainer||
+|[[Entertainer]]()||
 |:-|:-|
 |Skill Proficiencies| Acrobatics, Distraction|
 |Tool Proficiencies| Disguise Kit, A Musical Instrument|
@@ -45,7 +45,7 @@ Feature:
 Your performances bring you fame, the bigger the city you visit the more known you are. People that recognize you are more enamored by you and grant you +2 to your Charisma rolls when interacting with them.
 
 ***
-|Salary Man||
+|[[Salary Man]]()||
 |:-|:-|
 |Skill Proficiencies| Gather Information, Insight|
 |Langauges| 1 of Choice|
@@ -56,7 +56,7 @@ After every long rest, you gain 1000 Credits from your regular 9-5 job.
 After each quarter (12 Long rests), you can request a performance review, potentially getting a raise of 500 credits.
 
 ***
-|Politician||
+|[[Politician]]()||
 |:-|:-|
 |Skill Proficiencies| Persuasion, Gather Information|
 |Langauges| 2 of Choice|
