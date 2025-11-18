@@ -1,4 +1,4 @@
->The third and most populated planet in the Sol System. Original home of Humans and Prefabs. Earth was struck by several large meteorites across the globe introducing the Mords as well. 
+The third and most populated planet in the Sol System. Original home of Humans and Prefabs. Earth was struck by several large meteorites across the globe introducing the Mords as well. 
 
 |Earth|
 |-|
