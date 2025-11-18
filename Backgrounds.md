@@ -1,3 +1,4 @@
+
 |[Acolyte]()||
 |:-|:-|
 |Skill Proficiencies| Insight, Religion|
@@ -8,6 +9,28 @@ Feature:
 Gain a first level prayer.
 
 You and your adventuring companions can expect to receive free healing and care at a temple, shrine, or other established presence of your faith, though you must provide any material components needed for the prayers.
+
+***
+|[Adventurer]()||
+|:-|:-|
+|Skill Proficiencies| 1 of Choice from Strength, 1 of Choice from Dexterity|
+|Tool Proficiencies| A Musical Instrument|
+|Languages | 1 of Choice|
+|Equipment| 50ft of Braided Rope, Token from Home, Common Clothes, 1000 Credits|
+
+Feature:
+You live for the thrill of adventure, you can't stay in on place too long even if it means cutting down on rest. Long rests are 4 days long instead of 7.
+
+***
+|[Blue Collar]()||
+|:-|:-|
+|Skill Proficiencies| Athletics, Physical Science|
+|Tool Proficiencies| 2 Blue Collar [[Tool Kits]] of choice|
+|Equipment| A Blue Collar Tool Kit, Blue Collar Uniform, Union Hand Book, Common Clothes, 1500 Credits|
+
+Feature:
+Being in a union means your earnings are fair and you can't get fired for no reason.
+You gain an additional 20% credits for jobs and once per long rest if your hit points are reduced to 0 or less, they reduce to 1 instead.
 
 ***
 |[Charlatan]()||
@@ -35,11 +58,32 @@ Buying items from the Night Forum are often cheaper by about 20% but carry a 30%
 You can purchase intel and services on the night forum as well, nearly instantly, once someone bites.
 
 ***
-|[Entertainer]()||
+|[Entertainer, Broadcast]()||
 |:-|:-|
-|Skill Proficiencies| Acrobatics, Distraction|
-|Tool Proficiencies| Disguise Kit, A Musical Instrument|
+|Skill Proficiencies| 1 of Choice from Intelligence, Persuasion|
+|Languages | 2 of Choice|
+|Equipment| Cellular Device for reading Chat Messages, Common Clothes, 1500 Credits|
+
+Feature:
+Your performances bring you fame, the bigger the city you visit the more known you are. People that recognize you are more enamored by you and grant you +2 to your Charisma rolls when interacting with them.
+
+***
+|[Entertainer, Live]()||
+|:-|:-|
+|Skill Proficiencies| Persuasion, Distraction|
+|Tool Proficiencies| Cosmetology Kit, A Musical Instrument|
 |Equipment|A Musical Instrument, Token of admiration, Costume Clothes, Common Clothes, 1500 Credits|
+
+Feature:
+Your performances bring you fame, the bigger the city you visit the more known you are. People that recognize you are more enamored by you and grant you +2 to your Charisma rolls when interacting with them.
+
+***
+|[Entertainer, Personal]()||
+|:-|:-|
+|Skill Proficiencies| Escape, Persuasion|
+|Tool Proficiencies| Cosmetology Kit|
+|Languages | 1 of Choice
+|Equipment| Manacles, Token of admiration, Costume Clothes, Common Clothes, 1500 Credits|
 
 Feature:
 Your performances bring you fame, the bigger the city you visit the more known you are. People that recognize you are more enamored by you and grant you +2 to your Charisma rolls when interacting with them.
