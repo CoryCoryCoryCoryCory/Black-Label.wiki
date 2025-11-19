@@ -24,3 +24,10 @@ Spell attack modifier = Intelligence modifier + Proficiency Bonus
 
 ### Arcane Recovery
 Once per Short Rest, you regain a number of Spell Points equal to your Wizard level.
+
+### Council of Wizards
+You select a Council of Wizards you wish to align with, they have their own traditions.
+- [Alchemist](#Alchemist)
+- [Druid]()
+- [Necro-Mage]()
+- [Sorcerer]()
