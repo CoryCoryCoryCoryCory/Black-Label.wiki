@@ -11,11 +11,3 @@ The fourth planet and second planet to be inhabited in the Sol System. It has be
 **Population**: 4,991,554,210|
 ## Surface
 Approximately Half the surface has been completely terraformed thanks to advances in science and magic. Half the Red planet is now green and about a third is covered in ocean. The atmosphere is about as thick as earths with pollution being equivalent to earth in the 21st century.
-
-## Hellkeep
-The most secure prison facility in the Sol System.
-
-### Hellkeepers
-
-
-### The Hellkept
