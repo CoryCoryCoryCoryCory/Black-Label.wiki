@@ -19,4 +19,5 @@ Binary originally the code used for machines and electronics to transfer data wi
 # Russian
 # Sylvish
 # Tuku
+# Universal Sign Language (USL)
 # Vecbocca
