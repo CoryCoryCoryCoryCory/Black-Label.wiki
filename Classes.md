@@ -1,6 +1,36 @@
+Money buys everything in the [[Sol System]], including character progression.
+|Credits|Level|Proficiency Bonus|
+|:-|:-|:-|
+0	|1	|+2
+3,000	|2	|+2
+4,500	|3	|+2
+6,000	|4	|+2
+11,250	|5	|+3
+13,500	|6	|+3
+15,750	|7	|+3
+18,000	|8	|+3
+27,000	|9	|+4
+30,000	|10	|+4
+33,000	|11	|+4
+36,000	|12	|+4
+48,750	|13	|+5
+52,500	|14	|+5
+75,000	|15	|+5
+60,000	|16	|+5
+76,500	|17	|+6
+81,000	|18	|+6
+85,500	|19	|+6
+90,000	|20	|+6
+
+***
+
 ## [[Engineer]]
 An Engineer uses their intelligence to design and create new gear, vehicles, buildings, and even magic items if they are proficient to do so.
 They specialize in long ranged weaponry and can fill any other role a party may need.
+|Level|Features|
+|:-|:-|
+
+
 
 |Hit Points||
 |:-|:-|
@@ -15,6 +45,11 @@ They specialize in long ranged weaponry and can fill any other role a party may 
 |[[Tools]]||
 |Saving Throws| Intelligence, Vehicle|
 |[[Skills]]| Choose 3 skills from this list: Acrobatics, Computers, Distraction, Escape, Hide, Insight, Investigation, Medicine and Physics.|
+
+### Drone
+You have put all your free time into creating the perfect little drone. You have a [[Drone Companion]].
+### Overclocked
+Once per short rest, you can take an additional action on your turn.
 
 ## [[Priest]]
 A Priest is a unique classification for a combatant who specializes in destroying Horrors. Their dedication to the faith weakens eldritch creatures giving themselves and their allies the upper hand against them.
