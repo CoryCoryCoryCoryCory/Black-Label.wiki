@@ -13,7 +13,7 @@ A Wizard is a unique class locked behind the ability to use magic. Wizards chann
 |[[Tools]]||
 |Saving Throws| Intelligence, Wisdom|
 |[[Skills]]| Choose 2 skills from this list: Arcana, Astronomy, Cryptids, Culture, Insight, Investigation, Perception, Philosophy and Inter-Planetary Vehicle.|
-
+## 1st Level
 ### Spellcasting
 At 1st level, you know three cantrips of your choice from the spell list. You learn additional cantrips of your choice at higher levels, as shown in the Cantrips Known column of the Wizard table. At 1st level, you know six 1st-level spells of your choice.
 
@@ -27,7 +27,31 @@ Once per Short Rest, you regain a number of Spell Points equal to your Wizard le
 
 ### Council of Wizards
 You select a Council of Wizards you wish to align with, they have their own traditions.
-- [Alchemist](#Alchemist)
-- [Druid]()
-- [Necro-Mage]()
-- [Sorcerer]()
+- [Alchemist](Wizard#Alchemist)
+- [Druid](Wizard#Druid)
+- [Necro-Mage](Wizard#Necro-Mage)
+- [Sorcerer](Wizard#Sorcerer)
+## 2nd Level
+## 3rd Level
+## 4th Level
+## 4th Level
+## 4th Level
+## 4th Level
+## 4th Level
+## 4th Level
+## 4th Level
+## 4th Level
+## 4th Level
+## 4th Level
+## 4th Level
+## 4th Level
+## 4th Level
+## 4th Level
+## 4th Level
+## 4th Level
+## 4th Level
+# Councils
+## Alchemist
+## Druid
+## Necro-Mage
+## Sorcerer
