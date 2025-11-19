@@ -14,6 +14,7 @@ Binary originally the code used for machines and electronics to transfer data wi
 # HexDec
 # Deftero
 # Korero
+# Mandarin
 # Portuguese
 # Russian
 # Sylvish
