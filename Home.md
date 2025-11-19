@@ -1,7 +1,7 @@
 |Content|
 |:-|
 |[[Species]]|
-|[[Classes]]|
+|[[Character Progression]]|
 |[[Backgrounds]]|
 |[[Celestial Bodies]]|
 |[[Corporations]]|
